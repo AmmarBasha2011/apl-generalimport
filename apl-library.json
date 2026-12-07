@@ -1,0 +1,20 @@
+{
+  "name": "generalimport",
+  "package": "generalimport",
+  "version": "1.0.0",
+  "title": "مكتبة generalimport — مكتبة examples للغة APL للغة APL",
+  "description": "مكتبة examples للغة APL. كلمات عربية للغة APL تلف حزمة examples.",
+  "entry": "generalimport_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "generalimport"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "generalimport"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-generalimport"
+}
